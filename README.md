@@ -6,6 +6,8 @@ An interactive WebGL artwork in four movements. Brush the snow shelter to lift i
 
 [Explore Frostline online](https://ttttsdaf.github.io/Frostline/) · [Watch the full demo with sound · 94 seconds](https://ttttsdaf.github.io/Frostline/media/demo.mp4) · [Astrolabe](media/astrolabe.jpg) · [Ice passage](media/passage.jpg) · [Snow sculpture](media/sculpture.jpg)
 
+[Development retrospective (中文) · 一块雪砖为什么不肯发光](DEVELOPMENT.md) — How motion changed the lighting, why a winning result failed to hold up, and where long-running AI agents needed a human eye.
+
 ## Run
 
 Use a WebGL 2 browser. The project uses Three.js 0.187.0, Vite 8.3.8 and Web Audio. The recorded build used Node 24.21.0 and npm 11.19.0 on Windows x64. Choose a folder without `#` or `?` in its path.
