@@ -4,7 +4,7 @@ An interactive WebGL artwork in four movements. Brush the snow shelter to lift i
 
 ![The snow shelter](media/shelter.jpg)
 
-[Full journey with sound · 94 seconds](media/demo.mp4) · [Astrolabe](media/astrolabe.jpg) · [Ice passage](media/passage.jpg) · [Snow sculpture](media/sculpture.jpg)
+[Explore Frostline online](https://ttttsdaf.github.io/Frostline/) · [Watch the full demo with sound · 94 seconds](https://ttttsdaf.github.io/Frostline/media/demo.mp4) · [Astrolabe](media/astrolabe.jpg) · [Ice passage](media/passage.jpg) · [Snow sculpture](media/sculpture.jpg)
 
 ## Run
 
