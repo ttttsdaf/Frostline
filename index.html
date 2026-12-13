@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121f34">
+    <meta name="description" content="Explore a moving ice shelter, two frozen specimens and a flight through rings of snow.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23253550'/%3E%3Cpath d='M6 27V17L17 5H23L11 19V27ZM17 27V19L23 12V27Z' fill='white'/%3E%3C/svg%3E">
+    <title>Frostline · A Polar Field Journal</title>
+    <script type="module" crossorigin src="./assets/index-El22vyO_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-M58E01QC.css">
+  </head>
+  <body>
+    <main>
+      <div class="stage" id="stage" data-state="loading">
+        <div class="viewport" id="viewport" role="region" aria-label="Ice shelter view" aria-describedby="view-help view-keys" tabindex="-1"></div>
+        <div class="frost-cover" id="frost-cover" aria-hidden="true"></div>
+        <div class="vignette" aria-hidden="true"></div>
+        <header class="masthead">
+          <div class="wordmark" role="img" aria-label="Frostline">
+            <svg viewBox="0 0 226 32" fill="currentColor" fill-rule="evenodd" aria-hidden="true">
+              <path d="M0 31V17L13 1h9L7 20v11zm14 0V20l7-9v20z"/>
+              <g transform="translate(31 3)">
+                <path d="M0 26V0h19v6H7v5h10l-4 6H7v9z"/>
+                <path transform="translate(21)" d="M0 0h12q10 0 10 9 0 5.5-5 8l6 9h-8l-5-8H7v8H0zm7 6v6h5q3 0 3-3t-3-3z"/>
+                <path transform="translate(45)" d="M12-.5Q0-.5 0 12v2q0 12.5 12 12.5T24 14v-2Q24-.5 12-.5zm0 6Q7 5.5 7 12v2q0 6.5 5 6.5t5-6.5v-2q0-6.5-5-6.5z"/>
+                <path transform="translate(71)" d="M21 0H9Q0 0 0 8q0 6 7 7.5l6 1.4q2 .4 2 1.7 0 1.4-2.5 1.4H0v6h13q9 0 9-8 0-6-7.5-7.5L9 9.3Q7 9 7 7.5 7 6 9.5 6H17z"/>
+                <path transform="translate(94)" d="M0 0h22v6h-7.5v20h-7V6H0z"/>
+                <path transform="translate(118)" d="M0 0h7v20h12v6H0zM21 0h7v26h-7z"/>
+                <path transform="translate(149)" d="M0 26V0h6l10 14V0h7v26h-6L7 12v14z"/>
+                <path transform="translate(175)" d="M0 0h19v6H7v4h11v6H7v4h12v6H0z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="masthead-actions">
+            <button class="replay" id="sound" type="button" aria-label="Sound" aria-pressed="false" disabled><span id="sound-label">Sound off</span></button>
+            <button class="replay" id="replay" type="button" disabled>Replay intro</button>
+          </div>
+        </header>
+        <section class="caption" id="shelter-caption" aria-labelledby="title">
+          <h1 id="title">Night <br><em>Shelter.</em></h1>
+          <p>An ice shelter takes shape in the polar night.</p>
+        </section>
+        <section class="chamber-caption" id="chamber-caption" aria-labelledby="chamber-title" aria-hidden="true">
+          <p>Frostline field station</p>
+          <h2 id="chamber-title">Frozen<br>Signal.</h2>
+        </section>
+        <div class="loader" role="status">
+          <span id="status">Preparing scene</span>
+          <progress id="progress" value="0" max="1" aria-label="Opening progress"></progress>
+          <span class="loading-signal" aria-hidden="true">
+            <i style="--slot:0"></i><i style="--slot:1"></i><i style="--slot:2"></i><i style="--slot:3"></i><i style="--slot:4"></i>
+            <i style="--slot:5"></i><i style="--slot:6"></i><i style="--slot:7"></i><i style="--slot:8"></i><i style="--slot:9"></i>
+          </span>
+        </div>
+        <footer class="footer">
+          <button class="approach" id="approach" type="button" disabled>
+            <span class="scroll-line" aria-hidden="true"></span><span class="approach-label">Approach shelter</span>
+          </button>
+          <p class="view-help" id="view-help">
+            <span class="desktop-hint">Hover on the ice<br>Scroll to move</span>
+            <span class="touch-hint">Swipe to move</span>
+          </p>
+          <span class="screen-reader" id="view-keys">Use Left and Right to turn, Up and Down to move, Page Down and Page Up to visit stops, Enter to read a specimen, Escape to close it, End to visit the sculptures, or Home to return to the overview.</span>
+        </footer>
+        <div class="inspector" id="inspector" hidden>
+          <label>
+            <span>Opening frame</span>
+            <input id="scrub" aria-label="Opening frame" type="range" min="0" max="1" step="0.001" value="0">
+            <output id="scrub-value" for="scrub">0%</output>
+          </label>
+          <label>
+            <span>Scroll progress</span>
+            <input id="travel" aria-label="Scroll progress" type="range" min="0" max="1" step="0.001" value="0" disabled>
+            <output id="travel-value" for="travel">0%</output>
+          </label>
+        </div>
+        <noscript><p class="no-script">Enable JavaScript to view the 3D shelter.</p></noscript>
+      </div>
+    </main>
+  </body>
+</html>
