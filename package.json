@@ -1,0 +1,13 @@
+{
+  "name": "frostline-webgl",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node pack.mjs",
+    "build:static": "vite build --mode static",
+    "test": "node --test tests/*.mjs exhibits/verify.mjs flock/test.mjs acoustics/site.test.mjs motion/cut.test.mjs"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "vite": "8.3.8" }
+}
