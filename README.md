@@ -6,7 +6,7 @@ An interactive WebGL artwork in four movements. Brush the snow shelter to lift i
 
 [Explore Frostline online](https://ttttsdaf.github.io/Frostline/) · [Watch the full demo with sound · 94 seconds](https://ttttsdaf.github.io/Frostline/media/demo.mp4) · [Astrolabe](media/astrolabe.jpg) · [Ice passage](media/passage.jpg) · [Snow sculpture](media/sculpture.jpg)
 
-[Development retrospective (中文) · 一块雪砖为什么不肯发光](DEVELOPMENT.md) — How motion changed the lighting, why a winning result failed to hold up, and where long-running AI agents needed a human eye.
+[用 AI 开发交互作品，怎么判断下一轮还值得做？](DEVELOPMENT.md) — A retrospective in Chinese on testing how an interaction feels, the limits of visual scoring, and what AI agents could handle on their own.
 
 ## Run
 
